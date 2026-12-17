@@ -1,0 +1,324 @@
+{
+  "busiest_clients": [
+    {
+      "client": "10.57.12.190",
+      "first_seen": "2026-12-01 00:00:01",
+      "last_seen": "2026-12-01 23:59:56",
+      "requests": 70575
+    },
+    {
+      "client": "10.140.125.58",
+      "first_seen": "2026-12-01 00:00:05",
+      "last_seen": "2026-12-01 23:59:52",
+      "requests": 37568
+    },
+    {
+      "client": "10.71.52.174",
+      "first_seen": "2026-12-01 00:00:07",
+      "last_seen": "2026-12-01 23:59:59",
+      "requests": 25992
+    },
+    {
+      "client": "10.44.216.9",
+      "first_seen": "2026-12-01 00:00:12",
+      "last_seen": "2026-12-01 23:59:57",
+      "requests": 20316
+    },
+    {
+      "client": "10.15.47.56",
+      "first_seen": "2026-12-01 00:00:01",
+      "last_seen": "2026-12-01 23:59:50",
+      "requests": 16693
+    },
+    {
+      "client": "10.119.13.144",
+      "first_seen": "2026-12-01 00:01:01",
+      "last_seen": "2026-12-01 23:58:15",
+      "requests": 14077
+    },
+    {
+      "client": "10.101.214.57",
+      "first_seen": "2026-12-01 00:00:01",
+      "last_seen": "2026-12-01 23:59:24",
+      "requests": 12428
+    },
+    {
+      "client": "10.229.142.208",
+      "first_seen": "2026-12-01 00:00:01",
+      "last_seen": "2026-12-01 23:59:00",
+      "requests": 10866
+    },
+    {
+      "client": "10.3.81.179",
+      "first_seen": "2026-12-01 00:00:26",
+      "last_seen": "2026-12-01 23:59:07",
+      "requests": 9851
+    },
+    {
+      "client": "10.216.174.72",
+      "first_seen": "2026-12-01 00:00:31",
+      "last_seen": "2026-12-01 23:58:15",
+      "requests": 8865
+    }
+  ],
+  "errors_per_hour": [
+    {
+      "error_rate": 0.121108,
+      "errors": 1062,
+      "hour": 0,
+      "requests": 8769
+    },
+    {
+      "error_rate": 0.123785,
+      "errors": 535,
+      "hour": 1,
+      "requests": 4322
+    },
+    {
+      "error_rate": 0.119638,
+      "errors": 502,
+      "hour": 2,
+      "requests": 4196
+    },
+    {
+      "error_rate": 0.118294,
+      "errors": 516,
+      "hour": 3,
+      "requests": 4362
+    },
+    {
+      "error_rate": 0.122411,
+      "errors": 526,
+      "hour": 4,
+      "requests": 4297
+    },
+    {
+      "error_rate": 0.125218,
+      "errors": 1075,
+      "hour": 5,
+      "requests": 8585
+    },
+    {
+      "error_rate": 0.118583,
+      "errors": 2028,
+      "hour": 6,
+      "requests": 17102
+    },
+    {
+      "error_rate": 0.119422,
+      "errors": 4119,
+      "hour": 7,
+      "requests": 34491
+    },
+    {
+      "error_rate": 0.118532,
+      "errors": 7140,
+      "hour": 8,
+      "requests": 60237
+    },
+    {
+      "error_rate": 0.121093,
+      "errors": 9302,
+      "hour": 9,
+      "requests": 76817
+    },
+    {
+      "error_rate": 0.120657,
+      "errors": 10346,
+      "hour": 10,
+      "requests": 85747
+    },
+    {
+      "error_rate": 0.121409,
+      "errors": 10431,
+      "hour": 11,
+      "requests": 85916
+    },
+    {
+      "error_rate": 0.122339,
+      "errors": 8861,
+      "hour": 12,
+      "requests": 72430
+    },
+    {
+      "error_rate": 0.117235,
+      "errors": 9036,
+      "hour": 13,
+      "requests": 77076
+    },
+    {
+      "error_rate": 0.121521,
+      "errors": 9958,
+      "hour": 14,
+      "requests": 81945
+    },
+    {
+      "error_rate": 0.119067,
+      "errors": 9139,
+      "hour": 15,
+      "requests": 76755
+    },
+    {
+      "error_rate": 0.120576,
+      "errors": 7751,
+      "hour": 16,
+      "requests": 64283
+    },
+    {
+      "error_rate": 0.120391,
+      "errors": 6181,
+      "hour": 17,
+      "requests": 51341
+    },
+    {
+      "error_rate": 0.117887,
+      "errors": 5067,
+      "hour": 18,
+      "requests": 42982
+    },
+    {
+      "error_rate": 0.120381,
+      "errors": 4629,
+      "hour": 19,
+      "requests": 38453
+    },
+    {
+      "error_rate": 0.120392,
+      "errors": 4138,
+      "hour": 20,
+      "requests": 34371
+    },
+    {
+      "error_rate": 0.118139,
+      "errors": 3024,
+      "hour": 21,
+      "requests": 25597
+    },
+    {
+      "error_rate": 0.120554,
+      "errors": 2044,
+      "hour": 22,
+      "requests": 16955
+    },
+    {
+      "error_rate": 0.117593,
+      "errors": 1528,
+      "hour": 23,
+      "requests": 12994
+    }
+  ],
+  "slowest_endpoints": [
+    {
+      "mean_ms": 1025.796,
+      "page": "/api/v1/report",
+      "requests": 7544
+    },
+    {
+      "mean_ms": 731.126,
+      "page": "/api/v1/upload",
+      "requests": 3459
+    },
+    {
+      "mean_ms": 586.272,
+      "page": "/portal/transcript",
+      "requests": 13113
+    },
+    {
+      "mean_ms": 481.433,
+      "page": "/library/search",
+      "requests": 4556
+    },
+    {
+      "mean_ms": 431.193,
+      "page": "/timetable/export",
+      "requests": 30419
+    },
+    {
+      "mean_ms": 340.403,
+      "page": "/lms/submit",
+      "requests": 20522
+    },
+    {
+      "mean_ms": 294.789,
+      "page": "/api/v1/search",
+      "requests": 18494
+    },
+    {
+      "mean_ms": 271.807,
+      "page": "/downloads/handbook.pdf",
+      "requests": 8193
+    },
+    {
+      "mean_ms": 68.637,
+      "page": "/lms/quiz",
+      "requests": 3795
+    },
+    {
+      "mean_ms": 68.605,
+      "page": "/contact",
+      "requests": 4470
+    }
+  ],
+  "status_codes": {
+    "200": 772834,
+    "201": 19718,
+    "301": 19619,
+    "304": 58914,
+    "400": 14912,
+    "401": 15017,
+    "403": 9845,
+    "404": 49578,
+    "500": 14884,
+    "502": 6840,
+    "503": 7862
+  },
+  "summary": {
+    "distinct_clients": 4998,
+    "distinct_pages": 50,
+    "malformed_lines": 9977,
+    "total_lines": 1000000,
+    "valid_lines": 990023
+  },
+  "top_pages": [
+    {
+      "page": "/login",
+      "requests": 258879
+    },
+    {
+      "page": "/api/v1/attendance",
+      "requests": 120438
+    },
+    {
+      "page": "/courses/cs201",
+      "requests": 77499
+    },
+    {
+      "page": "/courses",
+      "requests": 55895
+    },
+    {
+      "page": "/alumni",
+      "requests": 44092
+    },
+    {
+      "page": "/courses/math101",
+      "requests": 35931
+    },
+    {
+      "page": "/timetable/export",
+      "requests": 30419
+    },
+    {
+      "page": "/hostel/rooms",
+      "requests": 26429
+    },
+    {
+      "page": "/courses/csc334",
+      "requests": 22963
+    },
+    {
+      "page": "/lms/submit",
+      "requests": 20522
+    }
+  ]
+}

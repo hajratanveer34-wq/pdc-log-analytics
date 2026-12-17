@@ -1,0 +1,14 @@
+PASS  empty                    lines=        0 malformed=      0 configs tested=120
+PASS  one_line_no_newline      lines=        1 malformed=      0 configs tested=120
+PASS  only_malformed           lines=       50 malformed=     50 configs tested=120
+PASS  crlf_endings             lines=      300 malformed=      0 configs tested=120
+PASS  blank_lines              lines=      203 malformed=    103 configs tested=120
+PASS  very_long_line           lines=      401 malformed=      1 configs tested=120
+PASS  no_final_newline         lines=      997 malformed=     18 configs tested=120
+PASS  prime_997_lines          lines=      997 malformed=     18 configs tested=120
+PASS  tiny_3_lines             lines=        3 malformed=      1 configs tested=120
+PASS  log_200k                 lines=  200,000 malformed=  3,959 configs tested=96
+PASS  checker self test: naive byte split gave 200,114 lines (4,183 malformed) vs correct 200,000 (3,959); difference detected
+PASS  access_1M.log            lines=1,000,000 malformed=  9,977 configs tested=64
+
+ALL 12 CHECKS PASS: parallel report == serial report in every configuration

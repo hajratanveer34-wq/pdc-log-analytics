@@ -1,0 +1,2 @@
+matplotlib>=3.5
+psutil>=5.9   # optional, only used to report physical core count and RAM

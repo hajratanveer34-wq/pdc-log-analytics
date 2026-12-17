@@ -1,0 +1,51 @@
+{
+  "hardware": {
+    "cpu_model": "Intel64 Family 6 Model 140 Stepping 1, GenuineIntel",
+    "logical_cores": 8,
+    "physical_cores": 4,
+    "ram_gb": 8.3,
+    "os": "Windows-10-10.0.26300-SP0",
+    "python": "3.11.9"
+  },
+  "file": "data/access_1M.log",
+  "workers": 4,
+  "serial": {
+    "read": 0.02705249999416992,
+    "split": 0.08718610001960769,
+    "parse": 2.906907600001432,
+    "report": 0.028372000000672415,
+    "total": 3.044249500002479
+  },
+  "parallel": {
+    "pool_startup": 0.13837599998805672,
+    "boundaries": 0.00045709998812526464,
+    "read": 0.0329314999980852,
+    "parse": 0.9659484250005335,
+    "serialize_transfer": 0.01675577501009684,
+    "scheduling_idle": 0.1366307749922271,
+    "merge": 0.03291569999419153,
+    "report": 0.0028728999895974994,
+    "total": 1.3278929000080097,
+    "chunks": 16,
+    "summary_bytes_total": 5403506,
+    "raw_lines_bytes_total": 59269772,
+    "chunk_busy_seconds": [
+      0.1992,
+      0.2144,
+      0.2225,
+      0.2319,
+      0.2414,
+      0.249,
+      0.2499,
+      0.2525,
+      0.265,
+      0.2709,
+      0.2842,
+      0.2873,
+      0.2883,
+      0.3001,
+      0.3064,
+      0.3229
+    ]
+  }
+}
